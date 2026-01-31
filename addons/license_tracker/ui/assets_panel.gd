@@ -604,7 +604,7 @@ func _file_list_can_drop_data(_point: Vector2, data: Variant) -> bool:
 
 
 func _file_list_drop_data(_point: Vector2, data: Variant) -> void:
-	if _selected_asset != null:
+	if _selected_asset == null:
 		return
 
 	var files := Utils.get_editor_dragged_files(data)
